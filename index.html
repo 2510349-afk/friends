@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="رسالة أمل وقوة من عابر وصديق إلكتروني">
+  <meta name="theme-color" content="#0a1628">
+  <title>رسالة من عابر وصديق إلكتروني</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================== ENTRY PAGE ======================== -->
+  <div id="entry-page" role="dialog" aria-label="صفحة الدخول">
+    <canvas id="entry-canvas" aria-hidden="true"></canvas>
+    <div id="entry-whales" aria-hidden="true"></div>
+
+    <div class="entry-card glass" id="entry-card">
+      <div class="entry-icon" aria-hidden="true">🐳</div>
+      <h1 class="entry-title">رسالة من عابر وصديق إلكتروني</h1>
+      <p class="entry-subtitle">
+        إذا وصلتِ إلى هنا،<br>
+        فربما كُتبت هذه الكلمات من أجلك.
+      </p>
+      <div class="entry-form">
+        <input
+          type="password"
+          id="password-input"
+          class="glass-input"
+          placeholder="أدخلي كلمة المرور"
+          aria-label="كلمة المرور"
+          autocomplete="off"
+        >
+        <button id="enter-btn" class="glass-btn" aria-label="دخول">
+          دخول
+        </button>
+        <p id="error-msg" class="error-msg" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== MAIN CONTENT ======================== -->
+  <main id="main-content" class="hidden" aria-hidden="true">
+
+    <!-- SECTION 1: WELCOME -->
+    <section id="welcome" class="section" aria-label="ترحيب">
+      <div class="section-whales" aria-hidden="true"></div>
+      <div class="welcome-content fade-target">
+        <h1 class="welcome-title">إلى صاحبة القلب الجميل</h1>
+        <p class="welcome-subtitle">
+          هذه ليست رسالة من شخص تعرفينه،<br>
+          وليست رسالة تبحث عن مقابل.
+        </p>
+        <p class="welcome-subtitle-2">
+          إنها مجرد كلمات،<br>
+          ربما وصلت في الوقت المناسب.
+        </p>
+        <button class="journey-btn glass-btn" id="start-journey" aria-label="ابدئي الرحلة">
+          ابدئي الرحلة
+        </button>
+      </div>
+      <div class="wave-bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- SECTION 2: BREATHE -->
+    <section id="breathe" class="section" aria-label="تنفس">
+      <div class="breathe-content fade-target">
+        <div class="breathe-ring" id="breathe-ring" aria-hidden="true">
+          <div class="breathe-circle" id="breathe-circle">
+            <span class="breathe-text" id="breathe-text">شهيق</span>
+          </div>
+        </div>
+        <p class="breathe-instruction" id="breathe-instruction">خذي نفساً عميقاً</p>
+        <div class="breathe-message">
+          <p>ليس عليكِ أن تكوني قوية طوال الوقت.</p>
+          <p>ولا يجب أن تحملي كل شيء وحدك.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: HEALING MESSAGES -->
+    <section id="healing" class="section" aria-label="رسائل شفاء">
+      <div class="healing-content">
+        <div class="healing-card glass fade-target" data-delay="0">
+          <p>الحزن ليس ضعفاً.</p>
+        </div>
+        <div class="healing-card glass fade-target" data-delay="1">
+          <p>الاشتياق لا يعني أنكِ عالقة في الماضي.</p>
+        </div>
+        <div class="healing-card glass fade-target" data-delay="2">
+          <p>بعض الجروح تحتاج وقتاً.</p>
+        </div>
+        <div class="healing-card glass fade-target" data-delay="3">
+          <p>من حقك أن تتعبي أحياناً.</p>
+        </div>
+        <div class="healing-card glass fade-target" data-delay="4">
+          <p>من حقك أن تستريحي.</p>
+        </div>
+        <div class="healing-card glass fade-target" data-delay="5">
+          <p>ومن حقك أيضاً أن تكملي طريقك.</p>
+        </div>
+        <div class="healing-card glass fade-target" data-delay="6">
+          <p>وجودك اليوم إنجاز بحد ذاته.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: WHALE SECTION -->
+    <section id="whale-world" class="section" aria-label="عالم الحيتان">
+      <div class="whale-world-bg" aria-hidden="true"></div>
+      <div class="whale-world-content fade-target">
+        <h2 class="whale-world-title">اضغطي على أي حوت لتكتشفي رسالة 🐳</h2>
+        <div class="whale-ocean" id="whale-ocean" aria-label="حيتان تفاعلية"></div>
+        <div class="whale-message-popup glass" id="whale-popup" aria-live="polite">
+          <p id="whale-popup-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: LOOK FORWARD -->
+    <section id="forward" class="section" aria-label="انظري إلى الأمام">
+      <div class="forward-content fade-target">
+        <h2 class="forward-title">انظري إلى الأمام</h2>
+        <div class="forward-text">
+          <p>هناك أشخاص رحلوا من حياتنا،<br>لكن أحلامنا ما زالت هنا.</p>
+          <p>هناك طرق لم نمشِ فيها بعد.</p>
+          <p>وهناك نجاحات لم نحققها بعد.</p>
+          <p class="forward-highlight">لا تسمحي للألم أن يسرق مستقبلك.</p>
+        </div>
+        <div class="timeline" id="timeline" aria-label="خط زمني">
+          <div class="timeline-track">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+          <div class="timeline-node" data-index="0">
+            <div class="timeline-dot"></div>
+            <span class="timeline-label">اليوم</span>
+          </div>
+          <div class="timeline-node" data-index="1">
+            <div class="timeline-dot"></div>
+            <span class="timeline-label">الدراسة</span>
+          </div>
+          <div class="timeline-node" data-index="2">
+            <div class="timeline-dot"></div>
+            <span class="timeline-label">النجاح</span>
+          </div>
+          <div class="timeline-node" data-index="3">
+            <div class="timeline-dot"></div>
+            <span class="timeline-label">دكتورة بصريات</span>
+          </div>
+          <div class="timeline-node" data-index="4">
+            <div class="timeline-dot"></div>
+            <span class="timeline-label">تحقيق الأحلام</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CALM MUSIC FEELING -->
+    <section id="calm" class="section" aria-label="لحظة هادئة">
+      <div class="calm-notes" id="calm-notes" aria-hidden="true"></div>
+      <div class="calm-whales" id="calm-whales" aria-hidden="true"></div>
+      <div class="calm-content fade-target">
+        <p class="calm-text">أحياناً لا نحتاج إلى كلمات كثيرة.</p>
+        <p class="calm-text calm-delay-1">فقط لحظة هادئة.</p>
+        <p class="calm-text calm-delay-2">نفس عميق.</p>
+        <p class="calm-text calm-delay-3">وفكرة جميلة.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 7: LETTER FROM THE HEART -->
+    <section id="letter" class="section" aria-label="رسالة من القلب">
+      <div class="letter-content fade-target">
+        <div class="letter-container" id="letter-container">
+          <span class="letter-cursor" id="letter-cursor" aria-hidden="true">|</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: FINAL -->
+    <section id="final" class="section" aria-label="الختام">
+      <div class="final-sky" id="final-sky" aria-hidden="true"></div>
+      <div class="final-sparkles" id="final-sparkles" aria-hidden="true"></div>
+      <div class="final-whales" id="final-whales" aria-hidden="true"></div>
+      <div class="final-content fade-target">
+        <p class="final-smile">ابتسمي...</p>
+        <p class="final-future">فهناك مستقبل جميل ينتظرك. 🐳</p>
+        <p class="final-keep">لا تتوقفي عن المحاولة.</p>
+        <div class="final-signature">
+          <p>تم إرسال هذه الرسالة بواسطة عابر وصديق إلكتروني.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
